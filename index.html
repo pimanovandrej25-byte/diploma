@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>Сайт</title>
+       <link rel="stylesheet" href="home_page_css.css">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+      <form class="form_Block_main_informaishen">
+          <a class="_a_1_form_Block_main_informaishen" href="hh.html">Информация</a>
+          <a class="_a_2_form_Block_main_informaishen" href="hh.html">О компании</a>
+          <b class="_a_3_form_Block_main_informaishen" onclick="showModal()">Контакты</b>
+          <script >
+            function showModal() {
+        
+                var overlay = document.createElement("div");
+                overlay.classList.add("overlay");
+              
+                
+                var modal = document.createElement("div");
+                modal.classList.add("modal");
+
+                var modal_2 = document.createElement("div");
+                modal_2.classList.add("modal_2")
+                
+                modal.innerHTML = `
+                  <h2>Контакты</h2>
+                  <p>Телефон: +7-913-639-82-80</p>
+                  <p>Email: valera.pimanov@mail.ru</p>
+                  <button class="button_div_js" onclick="closeModal()">Закрыть</button>
+                `;
+                modal_2.innerHTML =` 
+                   <img src="Снимок экрана 2026-03-27 113443.png"><label>WhatsApp: +7 913 639-82-80</label><br><label>Telegram: +7 913 639-82-80</label><br>
+                   <b>Телефон РОССИЯ: +7-913-639-82-80</b>
+                `;
+                modal.appendChild(modal_2);
+                overlay.appendChild(modal);
+                document.body.appendChild(overlay);
+              }
+              function closeModal() {
+                document.querySelector(".overlay").remove();
+            }
+          </script>
+          <input type="text" onclick="" placeholder="Ведите текст">
+          <label>+7-913-639-82-80</label>
+          <div class="home_foto">
+            <img src="free-icon-personal-information-14941256.png">
+          </div>
+      </form>
+      
+
+      <form class="form_Block_main">
+        <div class="div_form_Block_main">
+          <label class="label_form_Block_main_1"><b>Дипломы на заказ<br>по Энергетике и Нефтяниками</b></label><br><br>
+          <label class="label_form_Block_main_2">С 2016 года мы выполняем дипломы для любого ВУЗа. За эти годы мы помогли тысячи студентам и приобрели огромный опыт в этом нелегком деле.Делаем работы для ОмГТУ ,ОмГУ, ОмГАУ, ОмГПУ и других ВУЗов по РОССИЕ.</label>
+          <img src="images-removebg-preview.png">
+        </div>
+      </form>
+
+      <div class="grid_cards">
+        
+        <!--------------Диплом-Карточка------------------>
+        <form class="form_diploma">
+          <img src="диплом_фото_карточка_товара.jpg"><br><br>
+          <span class="text_diploma">Дипломная работа</span><br>
+          <div class="card-info">
+            <img class="card-info_img" src="фото студентов для карточки диплом.jpg"><br>
+          <div class="form_informaishen_diploma">
+            <label >-Стаж 10 лет</label><br>
+            <label>-Более 2000 клиентов</label><br>
+            <label>-Круглосуточная связь с клиентом</label>
+          </div>
+            <input class="text_diploma_informaishen_block" type="Button" value="ДОП.ИНФОРМАЦИЯ →"></input>
+          </div>
+          <div class="sum_and_Button">
+            <label class="label_diploma_informaishen_sum">ОТ 20.000₽</label>
+            <input class="text_diploma_informaishen" type="Button" value="ДОП.ИНФОРМАЦИЯ →"></input>
+          </div>
+        </form>
+        <!--------------Курсовая-работа------------------>
+        <form class="form_Coursework">
+          <img src="Снимок экрана 2026-03-27 095816.png"><br><br>
+          <span class="text_Coursework">Курсовая работа</span><br>
+          <div class="card-info-Coursework">
+            <img class="card-info_img-Coursework" src="фото студентов для карточки диплом.jpg"><br>
+          <div class="form_informaishen_Coursework">
+            <label >-Стаж 10 лет</label><br>
+            <label>-Более 2000 клиентов</label><br>
+            <label>-Круглосуточная связь с клиентом</label>
+          </div>
+            <input class="text_Coursework_informaishen_block" type="Button" value="ДОП.ИНФОРМАЦИЯ →"></input>
+          </div>
+          <div class="sum_and_Button-Coursework">
+            <label class="label_Coursework_informaishen_sum">ОТ 7.000₽</label>
+            <input class="text_Coursework_informaishen" type="Button" value="ДОП.ИНФОРМАЦИЯ →"></input>
+          </div>
+        </form>
+
+        <form class="form_diploma">
+          <img src="диплом_фото_карточка_товара.jpg"><br><br>
+          <span class="text_diploma">Дипломная работа</span><br>
+          <div class="card-info">
+            <img class="card-info_img" src="фото студентов для карточки диплом.jpg"><br>
+          <div class="form_informaishen_diploma">
+            <label >-Стаж 10 лет</label><br>
+            <label>-Более 2000 клиентов</label><br>
+            <label>-Круглосуточная связь с клиентом</label>
+          </div>
+            <input class="text_diploma_informaishen_block" type="Button" value="ДОП.ИНФОРМАЦИЯ →"></input>
+          </div>
+          <div class="sum_and_Button">
+            <label class="label_diploma_informaishen_sum">ОТ 20.000₽</label>
+            <input class="text_diploma_informaishen" type="Button" value="ДОП.ИНФОРМАЦИЯ →"></input>
+          </div>
+        </form>
+
+        <form class="form_diploma">
+          <img src="диплом_фото_карточка_товара.jpg"><br><br>
+          <span class="text_diploma">Дипломная работа</span><br>
+          <div class="card-info">
+            <img class="card-info_img" src="фото студентов для карточки диплом.jpg"><br>
+          <div class="form_informaishen_diploma">
+            <label >-Стаж 10 лет</label><br>
+            <label>-Более 2000 клиентов</label><br>
+            <label>-Круглосуточная связь с клиентом</label>
+          </div>
+            <input class="text_diploma_informaishen_block" type="Button" value="ДОП.ИНФОРМАЦИЯ →"></input>
+          </div>
+          <div class="sum_and_Button">
+            <label class="label_diploma_informaishen_sum">ОТ 20.000₽</label>
+            <input class="text_diploma_informaishen" type="Button" value="ДОП.ИНФОРМАЦИЯ →"></input>
+          </div>
+        </form>
+      </div>
+      
+
+    </body>
+</html>

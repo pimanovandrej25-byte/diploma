@@ -1,0 +1,443 @@
+body{
+    
+}
+.form_Block_main_informaishen b{
+    cursor:pointer; 
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.6); 
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+.button_div_js{
+    width:200px;
+    height:40px;
+    font-size:18px;
+    border-bottom-left-radius:20px;
+    border-bottom-right-radius:20px;
+    padding:7px 7px;
+    background-color:
+    white;
+    border-color:black;
+    margin-left: 920px;
+    margin-top: 385px;
+    border-width: 0 2px 2px 2px;
+}
+.button_div_js:hover{
+    background-color: black;
+    color:white;
+    border-color: rgb(228, 224, 224);
+}
+.modal {
+  background: white;
+  padding: 20px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  width: 1100px;
+  height: 500px;
+  text-align: center;
+}
+.modal_div_mail{
+    width: 200px;
+    background-color: rgb(151, 161, 170);
+}
+.modal_2{
+    width: 400px;
+    height: 500px;
+    border-radius: 20px;
+    margin-top: -580px;
+    background-color: rgb(230, 234, 236);
+}
+.modal_2 img{
+    margin-top: 50px;
+    width: 90px;
+    border-radius: 50px;
+    position: center;
+}
+.modal_2 b{
+    font-family:"monospace";
+    font-size:30px;
+}
+.modal_2 label{
+    font-size: 20px;
+    padding-top: 300px;
+}
+.form_Block_main_informaishen{
+   width: 100%;
+   margin-left: 450px;
+}
+._a_1_form_Block_main_informaishen{
+   font-size: 30px;
+   font-family:monospace;
+   color: rgb(0, 136, 255);
+   margin-left: 50px;
+   text-decoration: none;
+   
+}
+._a_2_form_Block_main_informaishen{
+   font-size: 30px;
+   font-family:monospace;
+   color: rgb(0, 136, 255);
+   margin-left: 50px;
+   text-decoration: none;
+   
+}
+._a_3_form_Block_main_informaishen{
+   font-size: 30px;
+   font-family:monospace;
+   color: rgb(0, 136, 255);
+   margin-left: 30px;
+   text-decoration: none;
+}
+._a_1_form_Block_main_informaishen:hover{
+   text-decoration: none;
+    color:black ;
+    border-radius: 20px;
+}
+._a_2_form_Block_main_informaishen:hover{
+   text-decoration: none;
+    color:black ;
+    border-radius: 20px;
+}
+._a_3_form_Block_main_informaishen:hover{
+   text-decoration: none;
+    color:black ;
+    border-radius: 20px;
+}
+.form_Block_main_informaishen input{
+    width: 600px;
+    height: 50px;
+    border-radius: 20px;
+    padding-left:15px;
+    padding-right:15px;
+    font-size: 18px;
+    font-family: sans-serif;
+    border: 2px solid rgb(238, 240, 241);
+    margin-left: 30px;
+    
+}
+.form_Block_main_informaishen input:hover{
+    border-color: rgb(210, 215, 218);
+    border-color: rgb(167, 167, 167);
+    background-color: rgb(241, 241, 241);
+    
+    
+}
+.form_Block_main_informaishen img{
+    width: 40px;
+    padding:9px 9px;
+    
+}
+.home_foto{
+   width: 60px;
+   height: 60px;
+   background-color: rgb(190, 194, 196);
+   border-radius: 20px;
+   margin-left: 1500px;
+   margin-top: -55px;
+}
+.form_Block_main_informaishen label{
+    font-family: sans-serif;
+    font-weight: 700;
+    padding-left: 30px;
+}
+.form_Block_main_informaishen label:hover{
+    color: rgb(0, 136, 255);
+}
+
+
+.form_Block_main{
+    width:100%;
+    height: 500px;
+    margin-top: 60px;
+    background-color: rgb(220, 225, 230);
+}
+.label_form_Block_main_1{
+    font-size:50px;
+    font-family: sans-serif;
+}
+.label_form_Block_main_2{
+    font-size: 20px;
+    
+}
+.div_form_Block_main{
+    width: 800px;
+    margin-left: 600px;
+    padding-top: 100px;
+}
+.form_Block_main img{
+    width: 400px;
+    margin-left: 850px;
+    margin-top: -202px;
+}
+
+.form_diploma img{
+    width: 230px;
+    padding-left: 15%;
+    padding-top: 5%;
+}
+.text_diploma{
+    font-size: 30px;
+    padding-left: 10%;
+    
+
+}
+.text_diploma_informaishen{
+    width:32%;
+    height: 35px;
+    border-radius: 20px;
+    background-color:rgb(255, 255, 255) ;
+    border-color: rgb(58, 93, 209);
+    margin-left: 10px;
+    font-size: 13px;
+    margin-top: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+    
+    
+}
+.text_diploma_informaishen:hover{
+    color:rgb(255, 255, 255);
+    background-color: black;
+    border:none;
+    
+
+
+}
+.sum_and_Button{
+    width: 500px;
+    margin-top: 20px;
+    margin-left: 18px;
+}
+.label_diploma_informaishen_sum{
+    
+}
+/*-----------------сетка_карточек----------------------*/
+.grid_cards{
+  display: grid;
+  grid-template-columns: repeat(3, 4fr);
+  gap: 100px;
+  
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.form_diploma{
+    width: 300px;
+    height: 400px;
+    background: white;
+    border:2px solid rgb(201, 201, 201);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    margin-left: 20px;
+    margin-top: 100px;
+    border-radius: 10px;
+    font-size: 20px;
+
+    position: relative; 
+    overflow: hidden;   
+}
+
+.form_diploma:hover{
+    transform: scale(1.05);
+}
+
+.card-info {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100px;
+
+    background: black;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 300px;
+
+    transform: translateY(100%);
+    opacity: 0;
+
+    transition: 0.6s;
+}
+
+.form_diploma:hover .card-info {
+    transform: translateY(0); 
+    opacity: 1;
+}
+.card-info_img{
+    padding-right: 111px;
+    transition: 0.3s;   
+    transform: scale(1);
+    
+
+}
+.form_diploma:hover .card-info_img {
+    transform: scale(1.3);
+    
+}
+.text_diploma_informaishen_block{
+    width:53%;
+    height: 35px;
+    border-radius: 20px;
+    background-color:rgb(255, 255, 255) ;
+    border-color: rgb(58, 93, 209);
+    margin-left: 120px;
+    font-size: 13px;
+    margin-top: 10px;
+    overflow: hidden;
+    
+    transition: 0.9s;
+    transform: translateY(100%);
+}
+.text_diploma_informaishen_block:hover{
+    color:rgb(255, 255, 255);
+    background-color: black;
+    border-color:rgb(255, 255, 255);
+}
+.card-info:hover .text_diploma_informaishen_block{
+    transform: translateY(0);
+}
+.form_informaishen_diploma{
+    width:90%;
+    background-color: rgb(65, 67, 68);
+    border-radius: 20px;
+    padding: 10px 10px;
+    margin-top: 50px;
+    margin-left: 5px;
+    border:2px solid white;
+    font-size: 18px;
+    transition:0.6s;
+}
+.form_informaishen_diploma:hover{
+    transform: scale(1.02);
+}
+
+/*=-------------------------------------*/
+.form_Coursework{
+    width: 300px;
+    height: 400px;
+    background: white;
+    border:2px solid rgb(201, 201, 201);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    margin-left: 20px;
+    margin-top: 100px;
+    border-radius: 10px;
+    font-size: 20px;
+    position: relative; 
+    overflow: hidden;   
+}
+.form_Coursework:hover{
+    transform: scale(1.05);
+}
+.card-info-Coursework {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100px;
+
+    background: black;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 300px;
+
+    transform: translateY(100%);
+    opacity: 0;
+
+    transition: 0.6s;
+}
+.form_Coursework:hover .card-info-Coursework {
+    transform: translateY(0); 
+    opacity: 1;
+}
+.card-info_img-Coursework{
+    margin-top: 2px;
+    margin-left: 15px;
+    padding-right: 111px;
+    transition: 0.3s;   
+    transform: scale(1);
+    
+
+}
+.form_Coursework:hover .card-info_img-Coursework {
+    transform: scale(1.9);
+}
+.text_Coursework_informaishen_block{
+    width:53%;
+    height: 35px;
+    border-radius: 20px;
+    background-color:rgb(255, 255, 255) ;
+    border-color: rgb(58, 93, 209);
+    margin-left: 120px;
+    font-size: 13px;
+    margin-top: 10px;
+    overflow: hidden;
+    transition: 0.9s;
+    transform: translateY(100%);
+}
+.text_Coursework_informaishen_block:hover{
+    color:rgb(255, 255, 255);
+    background-color: black;
+    border-color:rgb(255, 255, 255);
+}
+.card-info-Coursework:hover .text_Coursework_informaishen_block{
+    transform: translateY(0);
+}
+.form_informaishen_Coursework{
+    width:90%;
+    background-color: rgb(65, 67, 68);
+    border-radius: 20px;
+    padding: 10px 10px;
+    margin-top: 97px;
+    margin-left: 5px;
+    border:2px solid white;
+    font-size: 18px;
+    transition:0.6s;
+}
+.form_informaishen_Coursework:hover{
+    transform: scale(1.02);
+}
+.form_Coursework img{
+    width: 160px;
+    padding-left: 24%;
+    padding-top: 6%;
+}
+.text_Coursework{
+    font-size: 30px;
+    padding-left: 10%;
+}
+.text_Coursework_informaishen{
+    width:32%;
+    height: 35px;
+    border-radius: 20px;
+    background-color:rgb(255, 255, 255) ;
+    border-color: rgb(58, 93, 209);
+    margin-left: 10px;
+    font-size: 13px;
+    margin-top: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.text_Coursework_informaishen:hover{
+    color:rgb(255, 255, 255);
+    background-color: black;
+    border:none;
+}
+.sum_and_Button-Coursework{
+    width: 500px;
+    margin-top: 20px;
+    margin-left: 18px;
+}
